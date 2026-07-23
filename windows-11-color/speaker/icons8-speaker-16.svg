@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 24.2.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="&#x421;&#x43B;&#x43E;&#x439;_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 48 48"
+	 style="enable-background:new 0 0 48 48;" xml:space="preserve">
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="24" y1="0.6013" x2="24" y2="64.1056">
+	<stop  offset="0" style="stop-color:#199AE0"/>
+	<stop  offset="1" style="stop-color:#0782D8"/>
+</linearGradient>
+<path style="fill:url(#SVGID_1_);" d="M37,44H11c-1.105,0-2-0.895-2-2V6c0-1.105,0.895-2,2-2h26c1.105,0,2,0.895,2,2v36
+	C39,43.105,38.105,44,37,44z"/>
+<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="9.7059" y1="4.7059" x2="47.4164" y2="42.4164">
+	<stop  offset="0" style="stop-color:#4C4C4C"/>
+	<stop  offset="1" style="stop-color:#343434"/>
+</linearGradient>
+<circle style="fill:url(#SVGID_2_);" cx="12" cy="7" r="1"/>
+<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="18.7059" y1="-10.2941" x2="56.4164" y2="27.4164">
+	<stop  offset="0" style="stop-color:#4C4C4C"/>
+	<stop  offset="1" style="stop-color:#343434"/>
+</linearGradient>
+<circle style="fill:url(#SVGID_3_);" cx="36" cy="7" r="1"/>
+<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="-5.0441" y1="23.9559" x2="32.6664" y2="61.6664">
+	<stop  offset="0" style="stop-color:#4C4C4C"/>
+	<stop  offset="1" style="stop-color:#343434"/>
+</linearGradient>
+<circle style="fill:url(#SVGID_4_);" cx="12" cy="41" r="1"/>
+<linearGradient id="SVGID_5_" gradientUnits="userSpaceOnUse" x1="3.9559" y1="8.9559" x2="41.6664" y2="46.6664">
+	<stop  offset="0" style="stop-color:#4C4C4C"/>
+	<stop  offset="1" style="stop-color:#343434"/>
+</linearGradient>
+<circle style="fill:url(#SVGID_5_);" cx="36" cy="41" r="1"/>
+<g>
+	<radialGradient id="SVGID_6_" cx="24" cy="31" r="11.1403" gradientUnits="userSpaceOnUse">
+		<stop  offset="0.8815" style="stop-color:#000000"/>
+		<stop  offset="1" style="stop-color:#000000;stop-opacity:0"/>
+	</radialGradient>
+	<circle style="opacity:0.15;fill:url(#SVGID_6_);enable-background:new    ;" cx="24" cy="31" r="11"/>
+	<linearGradient id="SVGID_7_" gradientUnits="userSpaceOnUse" x1="15.0407" y1="22.0407" x2="36.8818" y2="43.8818">
+		<stop  offset="0" style="stop-color:#4C4C4C"/>
+		<stop  offset="1" style="stop-color:#343434"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_7_);" cx="24" cy="31" r="10"/>
+	<linearGradient id="SVGID_8_" gradientUnits="userSpaceOnUse" x1="16.2995" y1="23.2995" x2="32.9" y2="39.9">
+		<stop  offset="0" style="stop-color:#F9F9F9"/>
+		<stop  offset="1" style="stop-color:#C2C8CC"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_8_);" cx="24" cy="31" r="8"/>
+	<linearGradient id="SVGID_9_" gradientUnits="userSpaceOnUse" x1="17.0118" y1="24.0118" x2="34.0478" y2="41.0478">
+		<stop  offset="0" style="stop-color:#4C4C4C"/>
+		<stop  offset="1" style="stop-color:#343434"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_9_);" cx="24" cy="31" r="3"/>
+</g>
+<g>
+	
+		<radialGradient id="SVGID_10_" cx="24" cy="11.875" r="6.9627" gradientTransform="matrix(1.0182 0 0 1 -0.4364 0.25)" gradientUnits="userSpaceOnUse">
+		<stop  offset="0.8815" style="stop-color:#000000"/>
+		<stop  offset="1" style="stop-color:#000000;stop-opacity:0"/>
+	</radialGradient>
+	<ellipse style="opacity:0.15;fill:url(#SVGID_10_);enable-background:new    ;" cx="24" cy="12.125" rx="7" ry="6.875"/>
+	<linearGradient id="SVGID_11_" gradientUnits="userSpaceOnUse" x1="18.6244" y1="6.6244" x2="31.7291" y2="19.7291">
+		<stop  offset="0" style="stop-color:#4C4C4C"/>
+		<stop  offset="1" style="stop-color:#343434"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_11_);" cx="24" cy="12" r="6"/>
+	<linearGradient id="SVGID_12_" gradientUnits="userSpaceOnUse" x1="20.1497" y1="8.1497" x2="28.45" y2="16.45">
+		<stop  offset="0" style="stop-color:#F9F9F9"/>
+		<stop  offset="1" style="stop-color:#C2C8CC"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_12_);" cx="24" cy="12" r="4"/>
+	<linearGradient id="SVGID_13_" gradientUnits="userSpaceOnUse" x1="21.6706" y1="9.6706" x2="27.3493" y2="15.3493">
+		<stop  offset="0" style="stop-color:#4C4C4C"/>
+		<stop  offset="1" style="stop-color:#343434"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_13_);" cx="24" cy="12" r="1"/>
+</g>
+</svg>

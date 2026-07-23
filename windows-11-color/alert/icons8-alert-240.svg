@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="240px" height="240px">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Безымянный_градиент_138);
+      }
+
+      .cls-2 {
+        fill: url(#Безымянный_градиент_134);
+      }
+
+      .cls-3 {
+        fill: url(#Безымянный_градиент_133);
+      }
+    </style>
+    <linearGradient id="Безымянный_градиент_138" data-name="Безымянный градиент 138" x1="10.53093" y1="4.99195" x2="27.48153" y2="51.56334" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6d6d6d"/>
+      <stop offset="0.12552" stop-color="#626262"/>
+      <stop offset="0.987" stop-color="#464646"/>
+      <stop offset="0.998" stop-color="#454545"/>
+    </linearGradient>
+    <linearGradient id="Безымянный_градиент_134" data-name="Безымянный градиент 134" x1="18.3566" y1="-1872.99528" x2="24.57294" y2="-1908.24925" gradientTransform="matrix(1, 0, 0, -1, 0, -1864)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffda1c"/>
+      <stop offset="1" stop-color="#feb705"/>
+    </linearGradient>
+    <radialGradient id="Безымянный_градиент_133" data-name="Безымянный градиент 133" cx="18.189" cy="-1948.781" r="22.363" gradientTransform="matrix(1, 0, 0, -1, 0, -1930)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b4b4b"/>
+      <stop offset="0.531" stop-color="#393939"/>
+      <stop offset="1" stop-color="#252525"/>
+    </radialGradient>
+  </defs>
+  <path class="cls-1" d="M24.00043,4A1.96747,1.96747,0,0,0,22.2731,5.00878L1.82176,41.00568A2.00136,2.00136,0,0,0,3.54909,44H44.45078a2.001,2.001,0,0,0,1.72733-2.99432L25.72776,5.00878A1.96745,1.96745,0,0,0,24.00043,4Z"/>
+  <polygon class="cls-2" points="5 41 24.001 8 43 41 5 41"/>
+  <path class="cls-3" d="M24.014,39a2.55181,2.55181,0,0,1-1.812-.666,2.124,2.124,0,0,1-.714-1.613,2.055,2.055,0,0,1,.721-1.62,2.6383,2.6383,0,0,1,1.805-.631,2.56628,2.56628,0,0,1,1.798.638,2.08812,2.08812,0,0,1,.7,1.613,2.13406,2.13406,0,0,1-.693,1.633A2.54451,2.54451,0,0,1,24.014,39Zm2.222-19.279-.481,12.175a.69392.69392,0,0,1-.693.666H22.883a.6936.6936,0,0,1-.693-.668L21.735,19.72a.69384.69384,0,0,1,.693-.72h3.116A.69267.69267,0,0,1,26.236,19.721Z"/>
+</svg>

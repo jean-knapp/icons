@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 24.1.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+<path style="fill:#50E6FF;" d="M39,16v25c0,1.105-0.895,2-2,2H11c-1.105,0-2-0.895-2-2V7c0-1.105,0.895-2,2-2h17L39,16z"/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="28.5285" y1="374.5285" x2="33.5998" y2="379.5998" gradientTransform="matrix(1 0 0 -1 0 390)">
+	<stop  offset="0" style="stop-color:#3079D6"/>
+	<stop  offset="1" style="stop-color:#297CD2"/>
+</linearGradient>
+<path style="fill:url(#SVGID_1_);" d="M28,5v9c0,1.105,0.895,2,2,2h9L28,5z"/>
+<polygon style="fill:#0D62AB;" points="27,31.414 21,25.414 15.707,30.707 14.293,29.293 21,22.586 27,28.586 32.293,23.293 
+	33.707,24.707 "/>
+<circle style="fill:#199BE2;" cx="33" cy="24" r="2"/>
+<circle style="fill:#199BE2;" cx="27" cy="30" r="2"/>
+<circle style="fill:#199BE2;" cx="21" cy="24" r="2"/>
+<circle style="fill:#199BE2;" cx="15" cy="30" r="2"/>
+<radialGradient id="SVGID_2_" cx="38.0026" cy="38.0108" r="11.7635" gradientUnits="userSpaceOnUse">
+	<stop  offset="0.3479" style="stop-color:#000000"/>
+	<stop  offset="0.9362" style="stop-color:#000000;stop-opacity:0.0979"/>
+	<stop  offset="1" style="stop-color:#000000;stop-opacity:0"/>
+</radialGradient>
+<path style="opacity:0.3;fill:url(#SVGID_2_);" d="M38,26c-6.627,0-12,5.373-12,12c0,1.787,0.401,3.476,1.102,5H37
+	c1.105,0,2-0.895,2-2V26.05C38.669,26.023,38.338,26,38,26z"/>
+<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="30.9291" y1="30.9291" x2="45.0709" y2="45.0709">
+	<stop  offset="0" style="stop-color:#F44F5A"/>
+	<stop  offset="0.4429" style="stop-color:#EE3D4A"/>
+	<stop  offset="1" style="stop-color:#E52030"/>
+</linearGradient>
+<path style="fill:url(#SVGID_3_);" d="M48,38c0,5.522-4.478,10-10,10s-10-4.478-10-10s4.478-10,10-10S48,32.478,48,38z"/>
+<path style="fill:#FFFFFF;" d="M41.536,33.757l0.707,0.707c0.195,0.195,0.195,0.512,0,0.707l-7.071,7.071
+	c-0.195,0.195-0.512,0.195-0.707,0l-0.707-0.707c-0.195-0.195-0.195-0.512,0-0.707l7.071-7.071
+	C41.024,33.562,41.34,33.562,41.536,33.757z"/>
+<path style="fill:#FFFFFF;" d="M42.243,41.536l-0.707,0.707c-0.195,0.195-0.512,0.195-0.707,0l-7.071-7.071
+	c-0.195-0.195-0.195-0.512,0-0.707l0.707-0.707c0.195-0.195,0.512-0.195,0.707,0l7.071,7.071
+	C42.438,41.024,42.438,41.34,42.243,41.536z"/>
+</svg>
